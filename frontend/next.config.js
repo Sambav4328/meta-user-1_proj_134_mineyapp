@@ -1,0 +1,1 @@
+const nextConfig={output:'standalone',env:{REACT_APP_BACKEND_URL:process.env.REACT_APP_BACKEND_URL}};module.exports=nextConfig;
